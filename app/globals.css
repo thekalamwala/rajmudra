@@ -1,30 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@10..48,75..100,600..800&family=Poppins:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
 :root {
-  --font-sans: ui-sans-serif, system-ui, sans-serif;
-  --font-heading: ui-sans-serif, system-ui, sans-serif;
-  --font-display: ui-sans-serif, system-ui, sans-serif;
-  --font-grotesk: ui-sans-serif, system-ui, sans-serif;
-  --font-jakarta: ui-sans-serif, system-ui, sans-serif;
-  --font-poppins: ui-sans-serif, system-ui, sans-serif;
-  --az-font-grotesk: ui-sans-serif, system-ui, sans-serif;
-  --az-font-jakarta: ui-sans-serif, system-ui, sans-serif;
-  --az-font-serif: ui-serif, Georgia, serif;
-  --af-font-display: ui-sans-serif, system-ui, sans-serif;
-  --cf-font-display: ui-rounded, ui-sans-serif, system-ui, sans-serif;
-  --cf-font-body: ui-sans-serif, system-ui, sans-serif;
-  --ez-font-jakarta: ui-sans-serif, system-ui, sans-serif;
-  --isc-font-display: Impact, ui-sans-serif, sans-serif;
-  --isc-font-body: ui-sans-serif, system-ui, sans-serif;
-  --lf-font-display: ui-sans-serif, system-ui, sans-serif;
-  --lf-font-mono: ui-monospace, monospace;
-  --mb-font-display: ui-sans-serif, system-ui, sans-serif;
-  --td-font-display: ui-sans-serif, system-ui, sans-serif;
-  --td-font-body: ui-sans-serif, system-ui, sans-serif;
-  --tp-font-display: ui-sans-serif, system-ui, sans-serif;
-  --tp-font-body: ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-grotesk: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-jakarta: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --az-font-grotesk: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --az-font-jakarta: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --az-font-serif: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --af-font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --cf-font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --cf-font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --ez-font-jakarta: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --isc-font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --isc-font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --lf-font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --lf-font-mono: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --mb-font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --td-font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --td-font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --tp-font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --tp-font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
 }
 
 @custom-variant dark (&:is(.dark *));
